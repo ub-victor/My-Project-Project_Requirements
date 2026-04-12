@@ -17,7 +17,7 @@ This document is the **single source of truth** for the UI/UX design team. It pr
 The Smart Health Facility Management System is a centralized web‑based platform designed to:
 - Reduce patient waiting time by 30–40%
 - Improve equipment and room utilization
-- Provide real‑time operational dashboards
+- Provide real‑time operatio\nal dashboards
 - Enhance coordination among hospital staff
 
 ---
@@ -90,65 +90,69 @@ The design must:
 *All screens follow the **Global App Shell** (Sidebar + Header + Main Content).*
 
 ### 6.1 Login Screen
+```
 +--------------------------------------+
-| System Logo |
-
-Smart Health Facility System
-[Staff] [Patient] [Admin] (Pills)
-Email / Username [______________]
-Password [______________]
-[ Login ]
-Forgot Password?
+| System Logo                          |
+|                                      |
+| Smart Health Facility System         |
+| [Staff] [Patient] [Admin] (Pills)    |
+|                                      |
+| Email / Username [______________]    |
+| Password [______________]            |
+|                                      |
+| [ Login ]                            |
+| Forgot Password?                     |
 +--------------------------------------+
-text
+```
 **Requirements:** Centered card, role selection before login, error messages inline.
 
 ### 6.2 Receptionist Dashboard (Check‑In + Queue)
+```
 +--------------------------------------------------------------------------------+
-| Header |
+| Header                                                                         |
 +----------------------+---------------------------------------------------------+
-| Sidebar | [Quick Check‑In] |
-| | Search Patient: [________] [Add to Queue] |
-| | Emergency Walk‑In [Bypass Queue] |
-| |---------------------------------------------------------|
-| | Live Queue Monitor |
-| | Ticket | Patient | Service | Wait | Status | Progress |
-| | A‑12 | J.Doe | GP | 12m | Waiting| ▰▰▰▱▱ |
-| | A‑13 | M.Smith | Lab | 25m | Waiting| ▰▱▱▱▱ |
+| Sidebar              | [Quick Check‑In]                                    |
+|                      | Search Patient: [________] [Add to Queue]           |
+|                      | Emergency Walk‑In [Bypass Queue]                    |
+|                      |---------------------------------------------------------|
+|                      | Live Queue Monitor                                  |
+|                      | Ticket | Patient | Service | Wait | Status | Progress|
+|                      | A‑12   | J.Doe  | GP     | 12m  | Waiting| ▰▰▰▱▱   |
+|                      | A‑13   | M.Smith| Lab    | 25m  | Waiting| ▰▱▱▱▱   |
 +----------------------+---------------------------------------------------------+
-
-text
+```
 
 ### 6.3 Doctor Dashboard
+```
 +--------------------------------------------------------------------------------+
-| Header |
+| Header                                                                         |
 +----------------------+---------------------------------------------------------+
-| Sidebar | My Roster (4 remaining) |
-| | [Patient Name] | Wait Timer | Chief Complaint |
-| | [Large Teal Button: CALL NEXT PATIENT] |
-| |---------------------------------------------------------|
-| | Active Patient Chart (Tabs: Vitals / History / Notes) |
-| | BP: [] HR: [] Temp: [___] |
+| Sidebar              | My Roster (4 remaining)                             |
+|                      | [Patient Name] | Wait Timer | Chief Complaint        |
+|                      |                                                     |
+|                      | [Large Teal Button: CALL NEXT PATIENT]              |
+|                      |---------------------------------------------------------|
+|                      | Active Patient Chart (Tabs: Vitals / History / Notes)|
+|                      | BP: [] HR: [] Temp: [___]                           |
 +----------------------+---------------------------------------------------------+
-
-text
+```
 
 ### 6.4 Admin Dashboard (Analytics & Reporting)
+```
 +--------------------------------------------------------------------------------+
-| Header |
+| Header                                                                         |
 +----------------------+---------------------------------------------------------+
-| Sidebar | KPI Cards |
-| | [Avg Wait 18m] [In Queue 24] [Utilization 82%] |
-| |---------------------------------------------------------|
-| | Trend: Wait Time (Line Chart) |
-| | Bottlenecks: Rooms (Bar Chart) |
-| |---------------------------------------------------------|
-| | Equipment Status Table |
-| | Device | Status | Location |
-| | Portable XR | In Use | Ward 3B |
+| Sidebar              | KPI Cards                                           |
+|                      | [Avg Wait 18m] [In Queue 24] [Utilization 82%]     |
+|                      |---------------------------------------------------------|
+|                      | Trend: Wait Time (Line Chart)                       |
+|                      | Bottlenecks: Rooms (Bar Chart)                      |
+|                      |---------------------------------------------------------|
+|                      | Equipment Status Table                              |
+|                      | Device | Status | Location                        |
+|                      | Portable XR | In Use | Ward 3B                    |
 +----------------------+---------------------------------------------------------+
-
-text
+```
 
 ### 6.5 Patient Mobile View (PWA)
 +------------------------------+
